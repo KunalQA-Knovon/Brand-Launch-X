@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d40b44fa-9d3e-49b5-96c3-d642b68325af" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/config/environments/prod.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Pojo/loginPojo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/pages/function/Helper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/pages/function/dashBoardPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/pages/xPaths/initialTasksXpath.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/pages/xPaths/worldMapDataPageXpath.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/reporting/ExtentManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/reporting/TestListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/utils/SharedState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/BrandlaunchX/utils/sessionUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test-data/excel/loginCredencials.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/BrandlaunchX/InitialTasksTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/BrandlaunchX/WorldMapDataTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/BrandlaunchX/runner/TestRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/BrandlaunchX/stepDefinitions/worldMapSteps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/features/worldMapData.feature" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="36MuKsHTu2nXfHIs6jgBuZq3OzF" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Cucumber Java.Feature: worldMapData.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "TestNG.C:/Users/user/Downloads/BrandLaunchX/testng.xml.executor": "Run",
+    "TestNG.LoginTest.executor": "Run",
+    "TestNG.LoginTest.login.executor": "Run",
+    "TestNG.TestRunner (1).executor": "Run",
+    "TestNG.TestRunner.executor": "Run",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/user/Downloads/BrandLaunchX/src/test",
+    "onboarding.tips.debug.path": "C:/Users/user/Downloads/BrandLaunchX/src/main/java/org/BrandlaunchX/Main.java",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\user\Downloads\BrandLaunchX\src\test" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\Downloads\BrandLaunchX\src\main\resources" />
+      <recent name="C:\Users\user\Downloads\BrandLaunchX\src\test-data\excel" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG.C:/Users/user/Downloads/BrandLaunchX/testng.xml">
+    <configuration name="Feature: worldMapData" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="5" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/main/resources/features/worldMapData.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="BrandLaunchX" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin org.jetbrains.plugins.cucumber.java.run.CucumberJvm5SMFormatter" />
+      <option name="SUGGESTED_NAME" value="Feature: worldMapData" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="C:/Users/user/Downloads/BrandLaunchX/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="BrandLaunchX" />
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="BrandLaunchX" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.BrandlaunchX.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.brandlaunchX" />
+      <option name="MAIN_CLASS_NAME" value="org.BrandlaunchX.LoginTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestRunner (1)" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="BrandLaunchX" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.BrandlaunchX.runner.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.BrandlaunchX.runner" />
+      <option name="MAIN_CLASS_NAME" value="org.BrandlaunchX.runner.TestRunner" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestRunner" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="BrandLaunchX" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.runner.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.runner" />
+      <option name="MAIN_CLASS_NAME" value="org.runner.TestRunner" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.C:/Users/user/Downloads/BrandLaunchX/testng.xml" />
+        <item itemvalue="TestNG.TestRunner (1)" />
+        <item itemvalue="TestNG.TestRunner" />
+        <item itemvalue="Cucumber Java.Feature: worldMapData" />
+        <item itemvalue="TestNG.LoginTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d40b44fa-9d3e-49b5-96c3-d642b68325af" name="Changes" comment="" />
+      <created>1764828704605</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764828704605</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/BrandlaunchX/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
