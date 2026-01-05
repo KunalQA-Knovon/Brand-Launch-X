@@ -1,0 +1,13 @@
+[
+  {
+    "userId": 2,
+    "firstName": "Ankitash",
+    "lastName": "Tulyani",
+    "profileId": 2,
+    "emailId": "atulyani@conformancex.com",
+    "userName": "atulyani@conformancex.com",
+    "password": "123",
+    "geographyId": 0,
+    "isActive": true
+  }
+]

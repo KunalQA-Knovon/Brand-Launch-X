@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="21" passed="21" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-18T14:30:58 IST" name="All Test Suite" finished-at="2025-12-18T14:31:07 IST" duration-ms="9500">
+    <groups>
+    </groups>
+    <test started-at="2025-12-18T14:30:58 IST" name="BrandLaunchX Suite" finished-at="2025-12-18T14:31:07 IST" duration-ms="9500">
+      <class name="org.brandlaunchX.WorldMapDataTest">
+        <test-method is-config="true" signature="setupAndLogin()[pri:0, instance:org.brandlaunchX.WorldMapDataTest@7f0eb4b4]" started-at="2025-12-18T14:30:31 IST" name="setupAndLogin" finished-at="2025-12-18T14:30:58 IST" duration-ms="26640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupAndLogin -->
+        <test-method signature="worldMapTest()[pri:0, instance:org.brandlaunchX.WorldMapDataTest@7f0eb4b4]" started-at="2025-12-18T14:30:58 IST" name="worldMapTest" finished-at="2025-12-18T14:30:58 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- worldMapTest -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:org.brandlaunchX.WorldMapDataTest@7f0eb4b4]" started-at="2025-12-18T14:31:08 IST" name="quit" finished-at="2025-12-18T14:31:13 IST" duration-ms="5133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- org.brandlaunchX.WorldMapDataTest -->
+      <class name="org.brandlaunchX.InitialTasksTest">
+        <test-method is-config="true" signature="getObject()[pri:0, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:30:58 IST" name="getObject" finished-at="2025-12-18T14:30:58 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getObject -->
+        <test-method signature="verify_initial_Tasks_Launch_Plan()[pri:0, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:30:58 IST" name="verify_initial_Tasks_Launch_Plan" finished-at="2025-12-18T14:30:58 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_initial_Tasks_Launch_Plan -->
+        <test-method signature="verify_Market_Place()[pri:1, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:30:58 IST" name="verify_Market_Place" finished-at="2025-12-18T14:30:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Market_Place -->
+        <test-method signature="Select_Market_Place_task_to_finalise_Launch_Plan()[pri:2, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:30:58 IST" name="Select_Market_Place_task_to_finalise_Launch_Plan" finished-at="2025-12-18T14:31:02 IST" duration-ms="3392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Select_Market_Place_task_to_finalise_Launch_Plan -->
+        <test-method signature="verify_Launch_Localization()[pri:3, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:02 IST" name="verify_Launch_Localization" finished-at="2025-12-18T14:31:02 IST" duration-ms="100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Launch_Localization -->
+        <test-method signature="Select_Launch_Localization_task_to_finalise_Launch_Plan()[pri:4, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:02 IST" name="Select_Launch_Localization_task_to_finalise_Launch_Plan" finished-at="2025-12-18T14:31:03 IST" duration-ms="1398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Select_Launch_Localization_task_to_finalise_Launch_Plan -->
+        <test-method signature="verify_Market_Access()[pri:5, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:03 IST" name="verify_Market_Access" finished-at="2025-12-18T14:31:03 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Market_Access -->
+        <test-method signature="Select_Market_Access_task_to_finalise_Launch_Plan()[pri:6, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:03 IST" name="Select_Market_Access_task_to_finalise_Launch_Plan" finished-at="2025-12-18T14:31:04 IST" duration-ms="1256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Select_Market_Access_task_to_finalise_Launch_Plan -->
+        <test-method signature="verify_Regulatory_Team()[pri:7, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:04 IST" name="verify_Regulatory_Team" finished-at="2025-12-18T14:31:05 IST" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Regulatory_Team -->
+        <test-method signature="verify_Medical_Affairs()[pri:8, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_Medical_Affairs" finished-at="2025-12-18T14:31:05 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Medical_Affairs -->
+        <test-method signature="verify_Patient_Strategy()[pri:9, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_Patient_Strategy" finished-at="2025-12-18T14:31:05 IST" duration-ms="98" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Patient_Strategy -->
+        <test-method signature="verify_Forecasting()[pri:10, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_Forecasting" finished-at="2025-12-18T14:31:05 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Forecasting -->
+        <test-method signature="verify_Commercial_Effectiveness()[pri:11, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_Commercial_Effectiveness" finished-at="2025-12-18T14:31:05 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Commercial_Effectiveness -->
+        <test-method signature="verify_HR_Admin()[pri:12, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_HR_Admin" finished-at="2025-12-18T14:31:05 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_HR_Admin -->
+        <test-method signature="verify_TechOps()[pri:13, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_TechOps" finished-at="2025-12-18T14:31:05 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_TechOps -->
+        <test-method signature="verify_Finance()[pri:14, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:05 IST" name="verify_Finance" finished-at="2025-12-18T14:31:06 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Finance -->
+        <test-method signature="verify_Manufacturing()[pri:15, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:06 IST" name="verify_Manufacturing" finished-at="2025-12-18T14:31:06 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Manufacturing -->
+        <test-method signature="verify_niche_tasks()[pri:16, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:06 IST" name="verify_niche_tasks" finished-at="2025-12-18T14:31:06 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_niche_tasks -->
+        <test-method signature="Select_niche_Product_sections()[pri:17, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:06 IST" name="Select_niche_Product_sections" finished-at="2025-12-18T14:31:07 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Select_niche_Product_sections -->
+        <test-method signature="select_niche_Internal_Section()[pri:18, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:07 IST" name="select_niche_Internal_Section" finished-at="2025-12-18T14:31:07 IST" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- select_niche_Internal_Section -->
+        <test-method signature="select_niche_External_Section()[pri:19, instance:org.brandlaunchX.InitialTasksTest@130d63be]" started-at="2025-12-18T14:31:07 IST" name="select_niche_External_Section" finished-at="2025-12-18T14:31:07 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- select_niche_External_Section -->
+      </class> <!-- org.brandlaunchX.InitialTasksTest -->
+    </test> <!-- BrandLaunchX Suite -->
+  </suite> <!-- All Test Suite -->
+</testng-results>
